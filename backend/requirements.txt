@@ -1,0 +1,11 @@
+fastapi[all]
+uvicorn
+opencv-python
+ultralytics
+# face_recognition
+reportlab
+python-multipart
+numpy
+deepface
+tf-keras
+requests

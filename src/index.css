@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #14532d;
+  --color-primary-light: #166534;
+  --color-accent: #facc15;
+  --color-accent-dark: #eab308;
+  --color-danger: #dc2626;
+  --color-safe: #16a34a;
+  --color-bg: #f3f4f6;
+  --color-card: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-bg font-sans antialiased;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(22, 163, 74, 0.4);
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(22, 163, 74, 0.8);
+    opacity: 0.85;
+  }
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes dot-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.7); }
+}
+
+@keyframes border-glow {
+  0%, 100% { box-shadow: 0 0 10px rgba(250, 204, 21, 0.3); }
+  50% { box-shadow: 0 0 25px rgba(250, 204, 21, 0.7); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-breathe {
+  animation: breathe 3s ease-in-out infinite;
+}
+
+.animate-dot-pulse {
+  animation: dot-pulse 1.5s ease-in-out infinite;
+}
+
+.animate-border-glow {
+  animation: border-glow 2s ease-in-out infinite;
+}
+
+/* Leaflet fix */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.75rem;
+  z-index: 1;
+}
+
+/* Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 3px;
+}
+
+/* Log entry highlight */
+@keyframes highlight-fade {
+  0% { background-color: rgba(250, 204, 21, 0.2); }
+  100% { background-color: transparent; }
+}
+.log-highlight {
+  animation: highlight-fade 2s ease-out;
+}

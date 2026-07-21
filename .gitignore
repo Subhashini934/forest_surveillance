@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Database (runtime data, not source)
+*.db
+*.sqlite
+*.sqlite3
+
+# AI Model weights (large binaries — download separately)
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Generated output folders
+backend/reports/
+backend/alerts/
